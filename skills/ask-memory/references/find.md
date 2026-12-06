@@ -1,8 +1,8 @@
 # Find answers
 
-Resolve the requested subject, time range, and output from the conversation. Discover PocketMemo's available tools and their schemas.
+Resolve the requested subject, time range, and output from the conversation. Discover Little Brain's available tools and their schemas.
 
-Search with `search_files`, then read the relevant pages with `read_files`. Search transcripts when pages lack evidence. Try the spoken language and known spellings before concluding that evidence is absent. Expand only unresolved parts of the question.
+Search with `search_files`, then read the relevant pages with `read_files`. A hit with `retired: true` is an old page that is no longer current: read its `supersededBy` page, where it is given, and answer from that; where none is given, answer from the retired page and say it is no longer current. Mention the old page only when the change matters to the question. Search transcripts when pages lack evidence. Try the spoken language and known spellings before concluding that evidence is absent. Expand only unresolved parts of the question.
 
 Read cited runs with `read_transcript` when exact words, speakers, dates, or conflicting accounts matter. Follow pagination. Distinguish a proposal, a decision, and a later reversal. Cite the page or kept run for each material conclusion. Label gaps and inference.
 

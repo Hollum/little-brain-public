@@ -6,7 +6,42 @@ For ordinary ingestion, search the wiki for the run identifier and inspect its f
 
 Read the relevant topic pages and their sources. Consult `list_dictionary` for known transcription errors. Preserve uncertain names as uncertain. Add dictionary entries only for corrections the user supplied.
 
-File useful facts, decisions, proposals, and commitments on their topic pages. Cite kept run paths using the wiki's `sources` format. For PocketMemo's standard format, the resource is `bundle://` followed by the transcript path. Distinguish proposed tasks from confirmed commitments.
+## Distill, do not copy
+
+The wiki is distilled knowledge. The transcripts stay the record of what was said, and the wiki holds what it means. Write each fact, decision, proposal, and commitment in your own words, and integrate it into the topic page it belongs to: the person, the project, the place. Update a page that exists before you make a new one. Do not make a page whose only subject is one Recording or one day's Recording.
+
+Keep the transcript out of the page's body:
+
+```
+Not: - Wash the shirt. ("I have to wash that shirt.", 0:13, rec-000004)
+But: - Wash the shirt before work.
+```
+
+Put no quoted line, no time of a line, and no Recording or run identifier in the body. The page's `sources` and the folder's log entry are the only way back to the transcript. Quote a line only when the person asks for the exact words.
+
+Cite kept run paths using the wiki's `sources` format. For Little Brain's standard format, the resource is `bundle://` followed by the transcript path. Distinguish proposed tasks from confirmed commitments. In a page's front matter, put a text value that holds `: ` in double quotes, such as `title: "Trip: Bergen"`; unquoted, the server refuses the page.
+
+## Ask about what is missing
+
+Before you write, find what the transcript leaves open and the knowledge needs: who a name is, what "it" or "there" refers to, which project a task belongs to, whether a plan is decided. When the person is in the conversation, say what you plan to file and ask about these gaps first, in one round. Format the round like so:
+
+```
+❓ **Q1** - **<question title>**: <the question, with the choices where there are some>
+
+➡️ <your best guess, which stands if the person does not answer it>
+
+---
+
+❓ **Q2** - **<question title>**: <the question>
+
+➡️ <your best guess, or "leave it out">
+```
+
+Ask only about gaps that change what you write. Ask about facts that only the person knows: look up the rest in the wiki yourself. Do not ask the person to confirm what the transcript says clearly, because that costs them an answer and tells you nothing new. Wait for the answers before you write. If the transcript holds little worth keeping, say so instead of filling a page.
+
+Write the person's answer as knowledge, as plainly as the rest. Do not write on the page where the answer came from.
+
+When no person is there to ask, as in automatic filing, do not guess. File what is supported, leave the rest out, and report the open questions.
 
 When photos supply evidence, read the relevant images with `read_transcript_images`. Cite their transcript and image number. Images have no spoken line number.
 

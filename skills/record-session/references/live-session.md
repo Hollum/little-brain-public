@@ -6,6 +6,8 @@ Use the user's requested outputs: notes, questions, wiki context, external resea
 
 Identify the Recorder, ongoing Recording, and whether this session started it. Track successor Recording identifiers when continuous capture rolls over. Resolve capture and assistance deadlines separately from the request. State the interpretation at startup. Use the timer established by the capture procedure for an explicit recording duration. If a shared Recording makes the interpretation consequential, clarify before scheduling its stop. State a finite monitoring window when none is given. Use host-supported cancellation and waits. A skill cannot promise background work after the host ends its execution.
 
+For a call or a video, the capture source decides whose words arrive. The microphone hears the room. The computer's sound (`source` `computer`) hears the other people in the call. `both` holds the two in one Recording, and the Speaker model tells the voices apart by sound, not by source. Through the speakers the microphone hears the call too, so the other people are recorded twice and the transcript can be worse: suggest headphones, or `computer` alone when the person only listens. A headset that is one device for sound and microphone may be refused `NO_COMPUTER_SOUND`; this is not yet seen on a Mac. The source lasts until capture is stopped, also into the next Recording when continuous capture rolls over. A start while a Recording is under way changes nothing, and its answer's `source` says what records. To change the source, ask the person before stopping and starting again. Start the computer's sound only when the person asks for it, never because a call seems to begin.
+
 Keep one reader and one coordinator. They can be the same agent. Use existing native workers when available. Otherwise perform bounded work sequentially and explain the resulting update pace.
 
 ## Read efficiently
@@ -19,6 +21,8 @@ Pace subsequent reads with the host's wait facility. Start with roughly 10 secon
 Use `wait_for_transcription_events` for kept-run lifecycle and source-change events. Preserve its returned cursor and drain `more`. On `missed` or `begunAgain`, reconcile the Recording and run list. Deduplicate replayed work by source and operation. It is not a live-text subscription. A local event-file watcher requires an existing host adapter and the correct local store. A remote MCP connection supplies no filesystem access.
 
 Show stale or incomplete coverage when the result says `behind this call` or `not followed here`. An empty read is not proof that the meeting ended.
+
+Under `computer` or `both`, the computer's sound delivers nothing while nothing plays, and the Recording holds silence there. An empty read then can mean a quiet call, or a system that does not let the program record the computer's sound. Read `computerSound` in `get_recorder_status`: `lastSoundAt` says when sound last came, and `note` says what the person can do. The note shows for about the first second of every start, so read again a few seconds later before relaying it. Say it once, not on every read.
 
 ## Dispatch bounded work
 
@@ -40,7 +44,22 @@ For a dashboard, keep rendering separate from reasoning. Update a small state do
 
 When capture ends, wait within the session's remaining budget for kept runs. Reconcile provisional notes against the final evidence. Report incomplete finalization if it remains pending.
 
-Leave wiki filing to its designated writer. Do not race the background ingester. A live dashboard is not the canonical wiki.
+A live dashboard is not the canonical wiki.
+
+## File what was recorded
+
+A Recording that this session started is this session's to file, unless another writer has it. Settle the writer at startup:
+
+- Read `background_ingest` where your profile lists it. If its mode is `automatic`, the background ingester files every Recording: leave filing to it and do not race it.
+- If `wiki/agents.md` says to file only when the person asks, do not file.
+- If you cannot tell, ask the person once.
+- Otherwise this session is the writer. Say so at startup, so that the person can say no.
+
+Never file a Temporary transcript.
+
+File through the `save-to-wiki` skill, with its rules for distilling and citing. If that skill is not installed, do not file: the rules for a page are there, not here. Tell the person that the Recording is not in their notes, and why. While the Recording goes on, file only what a kept run already supports, such as a part that a bound closed, and only when it is worth keeping. A live tail is provisional and cannot be cited: hold what it suggests as candidates, and write none of it yet.
+
+When capture ends and the runs are kept, look at the whole Recording before you write. A later line can correct an earlier one, so decide from the whole picture what to add, what to update, and what to remove, both among your candidates and on the pages that exist, including what you filed while it went on. Then ask the person about what is missing, in the round that `save-to-wiki` gives, and write once.
 
 On disconnect, mark the view stale and retry with backoff within the session's limit. After restart, resolve the Recording and kept runs again. Treat cursors as hints until the server confirms continuity.
 

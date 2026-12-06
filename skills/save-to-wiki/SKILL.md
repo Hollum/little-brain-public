@@ -1,6 +1,6 @@
 ---
 name: save-to-wiki
-description: Put knowledge into the person's PocketMemo memory. File a transcript's knowledge into the wiki, import and transcribe an existing audio file, save an answer, correct or merge pages, add a misheard word to the Custom Dictionary, and review the wiki's quality. Use when the person asks to save, file, add, ingest, correct, tidy or review something in the wiki, says a word was misheard, or gives an audio file to transcribe. Every change to the wiki goes through this skill.
+description: Put knowledge into the person's Little Brain memory. File a transcript's knowledge into the wiki, import and transcribe an existing audio file, save an answer, correct or merge pages, add a misheard word to the Custom Dictionary, and review the wiki's quality. Use when the person asks to save, file, add, ingest, correct, tidy or review something in the wiki, says a word was misheard, or gives an audio file to transcribe. Every change to the wiki goes through this skill.
 ---
 
 # Save to the wiki
