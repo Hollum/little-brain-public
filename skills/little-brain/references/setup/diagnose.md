@@ -1,8 +1,8 @@
 # Diagnose the setup
 
-Use this check when something does not work, when a setup step fails, or when you are not sure where the problem is. Do the checks in order. Each stage needs the stage before it, so the first stage that fails is usually the cause. Stop at that stage and fix it before you go on.
+Start with the failed operation and the error the person saw. If the evidence points to a specific stage, verify it there. For an unexplained failure or a full setup check, work through the stages in order. Stop at the first failure that explains the symptom and report the evidence and next step. A request for an explanation ends there.
 
-Each check only reads. Do not restart, clear, reinstall or change anything during the check, because a change removes the evidence of the cause. Change things only after the check, as SKILL.md says.
+Each check only reads. Do not restart, clear, reinstall or change anything during the check, because a change removes the evidence of the cause. Change things only after the check, as settings.md says.
 
 ## 1. The computer
 
@@ -30,6 +30,7 @@ A transcript with words that nobody said, or in the wrong script, can come from 
 ## 4. The connection
 
 - In Claude Code, `claude mcp get memory` says whether the connection is saved and whether it connects.
+- If it says `Rejected`, the person did not approve the server of the project's `.mcp.json` when Claude Code asked. A rejected server is not loaded, and `/mcp` does not list it. Give the person the command that asks again: `claude mcp reset-project-choices` (in Claude Code, after `!` in the prompt). Then they restart and choose to use the server. Only the person approves a server: do not change `enabledMcpjsonServers` or `disabledMcpjsonServers` in the settings yourself, because an agent that approves its own tools goes around the person, and Claude Code blocks it.
 - `memory-server clients` lists each client name with its access.
 - If the connection is saved but the tools are missing, the client did not load them. A client loads its tools only when it starts. The first start of the server can take longer than the client waits. If the server runs now, one restart of the client usually connects it.
 

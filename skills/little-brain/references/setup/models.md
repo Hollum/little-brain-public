@@ -18,7 +18,7 @@ Read each model's languages from `list_local_models`. Parakeet does not transcri
 
 ## Choose the size
 
-Some models come in two sizes: the full size and a smaller size. The smaller size needs about a third of the memory. Its text is a little less exact. A model that is too big for the computer stops the server in the middle of a transcription. The size depends on the computer:
+Some models come in two sizes: the full size and a smaller size. The smaller size uses roughly one third as much memory. Its text is a little less exact. A model that is too big for the computer stops the server in the middle of a transcription. The size depends on the computer:
 
 | Computer | Size |
 |---|---|

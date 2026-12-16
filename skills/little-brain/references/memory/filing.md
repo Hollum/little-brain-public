@@ -13,7 +13,7 @@ The wiki is distilled knowledge. The transcripts stay the record of what was sai
 Keep the transcript out of the page's body:
 
 ```
-Not: - Wash the shirt. ("I have to wash that shirt.", 0:13, rec-000004)
+Not: - Wash the shirt. ("I have to wash that shirt.", at 13 seconds, rec-000004)
 But: - Wash the shirt before work.
 ```
 

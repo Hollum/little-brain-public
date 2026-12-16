@@ -8,7 +8,7 @@ Ask with the question tool, as one question where the person can pick more than 
 
 - The program, `memory-server`.
 - The agent's connection to it, and its access.
-- The skills in this project.
+- The Little Brain skill in this project.
 - A project's notes folder: only its connection and its copy are turned off. Its files stay.
 - The memory: the recordings, the transcripts, the wiki, the voices and the downloaded models.
 
@@ -32,11 +32,11 @@ The memory of `memory-server` is in `~/Library/Application Support/Memory-Server
 6. Remove the program:
 
    ```sh
-   curl -fsSL https://github.com/Hollum/little-brain-public/releases/latest/download/install.sh | bash -s -- --uninstall
+   curl -fsSL https://downloads.alittlebrain.com/memory-server/install.sh | bash -s -- --uninstall
    ```
 
 7. If the person chose it and said yes twice, remove the memory's folder.
-8. Remove the skills last, because you use this skill until the end: `npx skills remove record-session ask-memory set-up-and-fix save-to-wiki`, from the project's folder.
+8. Remove the project-installed skill last, if requested, with `npx skills remove little-brain`, from the project's folder.
 
 ## Make sure that it is gone
 

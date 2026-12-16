@@ -1,19 +1,16 @@
----
-name: set-up-and-fix
-description: Set up Little Brain, change its settings, and find out why something is not working. Use for first use or a new computer, installing, updating or uninstalling memory-server, connecting an agent, choosing where the memory lives (on a Recorder, on this computer, or for one project only, with its notes as files in that project), access, Recorder pairing, Transcription models and languages, how recordings are filed in the notes, how long audio is kept, voices, locations and sync. Use it also whenever the person reports a problem, such as a recording that did not start, a transcript that never arrives or has wrong words, a server that stopped or crashed, or changes that do not reach the Recorder, even when they do not say "setup".
----
-
 # Set up and fix
 
 Read only the reference that the request needs:
 
 | The request | Read |
 |---|---|
-| First use, a new computer, connecting an agent, or keeping a project's notes as files in that project | [setup.md](references/setup.md) |
-| Install or update the server, or where to download it | [install.md](references/install.md) |
-| Uninstall: remove the server, the connection, a project's notes folder, the skills or the memory | [uninstall.md](references/uninstall.md) |
-| Which Transcription model or language, its size, or a server that stopped during a transcription | [models.md](references/models.md) |
-| Something does not work, or you are not sure where the problem is | [diagnose.md](references/diagnose.md) |
+| First use, a new computer, connecting an agent, or keeping a project's notes as files in that project | [setup.md](setup.md) |
+| Install or update the server, or where to download it | [install.md](install.md) |
+| Uninstall: remove the server, the connection, a project's notes folder, the skills or the memory | [uninstall.md](uninstall.md) |
+| Which Transcription model or language, its size, or a server that stopped during a transcription | [models.md](models.md) |
+| Something does not work, or you are not sure where the problem is | [diagnose.md](diagnose.md) |
+
+If the request is only "set up", do not ask what the person wants. Do the checks in “Look first” in [setup.md](setup.md). The state tells you whether to set up, to connect, or to fix, and you recommend one of them.
 
 ## Ask the person
 
@@ -31,7 +28,7 @@ If you have a tool that asks the person a question with choices, use it for each
 
 Find out what the person wants. Read the server's tools and your current profile. Read the related status before you propose or make a change, because a change made on a guess can hide the real cause.
 
-If the cause is not clear, do the check in [diagnose.md](references/diagnose.md) before you change anything. Read only the settings and diagnostics that relate to the problem. Keep these stages apart: the Recorder is reached, it records, speech becomes text, the text is filed in the wiki, and the changes sync. When one stage works, this does not prove that the next stage works.
+If the cause is not clear, do the check in [diagnose.md](diagnose.md) before you change anything. Read only the settings and diagnostics that relate to the problem. Keep these stages apart: the Recorder is reached, it records, speech becomes text, the text is filed in the wiki, and the changes sync. When one stage works, this does not prove that the next stage works.
 
 Use the server's tool schemas and its error messages to set up and configure. An error message says what was refused and what to do next. A remote server's files and microphone are on the computer of that server.
 

@@ -8,6 +8,6 @@ For a new file, inspect the available import tool's schema. Establish whether it
 
 Import within the requested scope. After an uncertain result, inspect the Audio file catalog before retrying. Report waiting, failed, and completed transcription separately. Retry transcription only within the user's requested scope.
 
-Read the kept result with `read_transcript`, including continuation parts. If wiki filing is requested, read [filing.md](filing.md) and follow this skill's write rules. A requested summary is read-only work: answer it from the kept result, or with Little Brain's `ask-memory` skill when it is installed.
+Read the kept result with `read_transcript`, including continuation parts. If wiki filing is requested, read [filing.md](filing.md) and follow [save.md](save.md). A requested summary is read-only work: answer it from the kept result using [ask.md](ask.md).
 
 Report the Audio file identity and observed result. An import can trigger an existing automatic ingester; this procedure does not start an additional writer.

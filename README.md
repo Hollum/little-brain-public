@@ -21,25 +21,30 @@ memory-server setup      # installs the transcription model (it says the size an
 memory-server connect    # prints the line that connects Claude Code, Codex or another MCP client
 ```
 
-Run the install command again to update. To remove the program and keep your memory:
+From version 0.4.0 the program updates itself. While it runs, it looks once a day for a new
+version, checks its signature, and installs it when nothing is going on. `memory-server update`
+updates now, and `memory-server update off` turns this off. On version 0.3.0 or older, run the
+install command again once.
+
+To remove the program and keep your memory:
 
 ```sh
 curl -fsSL https://github.com/Hollum/little-brain-public/releases/latest/download/install.sh | bash -s -- --uninstall
 ```
 
-## Install the skills
+## Install the Little Brain skill
 
-The skills in [`skills/`](skills) tell an agent how to record, ask the memory, save to the wiki,
-and set up or fix Little Brain. Install them into one project with the
+The [little-brain skill](skills/little-brain) covers recording, transcription, sharing, live
+visual notes, memory and setup. Install it in a project with the
 [skills CLI](https://github.com/vercel-labs/skills), from that project's folder:
 
 ```sh
 npx skills add Hollum/little-brain-public
 ```
 
-The skills call the server's tools, so the agent must also be connected to the server
+The skill calls the server's tools, so the agent must also be connected to the server
 (`memory-server connect`). A client that loads skills from the MCP server, as Claude Code
-does, already gets them from there.
+does, already gets it from there. Try `/little-brain start` to record or ask what was decided in a meeting. The command name can include the server name.
 
 Each release's archive carries `THIRD-PARTY-NOTICES.txt`, the licences of the software the program
 includes.
