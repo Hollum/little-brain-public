@@ -7,7 +7,7 @@ Work from what the person wants to have when the talk ends. They seldom know whi
 - **They want to follow along, or to know what was decided or what to do next.** Open the view, keep a [Canvas](../canvas/canvas.md) while people talk, and [check the open question](../discovery/investigate.md) whose answer would change their next step. The view shows only the words, and a listener cannot sort out from a running text what was decided, taken back or left open.
 - **They name one output**, such as questions, wiki context or a dashboard. Make that one, in the form they ask for, and leave the others. A list can be a reply and needs no Canvas: give new items beside your next call, and the whole list at the end.
 
-Say in one line at startup what you will keep, so that the person can say no. Start capture before you read the Canvas procedures, because people may already be talking.
+Say in one line at startup what you will keep, so that the person can say no. If you are to start capture, start it first, because people may already be talking. Then read [canvas.md](../canvas/canvas.md) before the first `set_canvas`.
 
 Identify the Recorder, ongoing Recording, and whether this session started it. Track successor Recording identifiers when continuous capture rolls over. Resolve capture and assistance deadlines separately from the request. State the interpretation at startup. Use the timer established by the capture procedure for an explicit recording duration. If a shared Recording makes the interpretation consequential, clarify before scheduling its stop. State a finite monitoring window when none is given. Use host-supported cancellation and waits. A skill cannot promise background work after the host ends its execution.
 
@@ -56,9 +56,28 @@ For a dashboard, keep rendering separate from reasoning. Where it shows the tran
 
 ## Finish or recover
 
-When the person asks for a summary, or to stop, read once more first, and only then stop if they asked for it. From the stop until the run is kept, which can take half a minute, a read gives no words. So answer from what you have heard, marked as provisional, in the same message as the call that waits for the kept run: the person has the answer while you wait. Then read the kept run to its end, correct the Canvas if you kept one, and say only what the run adds or corrects, since the last things said are often the next meeting and the tasks.
+When the person asks for a summary, or to stop, read once more first, and only then stop if they asked for it. From the stop until the run is kept, which can take half a minute, a read gives no words. So answer from what you have heard, marked as provisional, in the same message as the call that waits for the kept run: the person has the answer while you wait. Then read the kept run to its end and say only what it adds or corrects, since the last things said are often the next meeting and the tasks.
 
-When capture ends, wait within the session's remaining budget for kept runs. Reconcile provisional notes against the final evidence. Report incomplete finalization if it remains pending.
+### Finish the Canvas
+
+If you kept a Canvas, do these in order:
+
+1. **Write what you heard and have not written**, before the kept run comes: the summing-up, the last tasks, *now*. What rests only on *Heard just now* goes in as *open* or *proposed*, and is raised in step 3 when a numbered line holds it.
+2. **Read the kept run to its end.** While `read_transcript` says that it is still being transcribed, wait within the session's remaining budget. If it does not come, say on the board and to the person that the check was not made.
+3. **Compare the two, both ways.** The kept run is a second hearing of the same talk, and it can be wrong where the live words were right. So a part stays as it is unless a numbered line clearly says otherwise. Then add each decision and each taken task that a numbered line holds and the board lacks.
+   - **Remove nothing because you did not find it.** What you cannot find in either hearing, after you have looked for it in other spellings, is lowered. A decision or a taken task without its yes takes the weaker word. A claim with no trace at all becomes a question under *Still open*, keeping its `id`, and says *not found in the transcript*. A mark in the picture says so in its label, in place. A yes in a numbered line you read live counts, also where the kept run lost it or gives it another label. Your own notes, counts marked as yours and what a photo shows stay as they are.
+   - **Who.** A `Speaker` label says which voice the software heard, and it is sometimes wrong. A label alone never changes or removes an owner that stands on the board. If the kept label points to somebody else, keep the owner and show beside it, in words the reader sees, that the two hearings differ on who it was. Only the words of the talk change an owner (*"Mei, will you ring them?"*, *"Yes"*), or the person telling you.
+   - **A task with no owner yet.** *"I'll book the bus"* names nobody, so its owner is whoever spoke the line. A name that the transcript gives as that line's Speaker may fill the place. A Speaker number may not, nor a role worked out from a number, unless the lines themselves tie the voice to a name ([what-was-said.md](../canvas/what-was-said.md)).
+   - **An owner known by the voice alone**, new or already on the board, is shown as uncertain where the name stands: the reader sees it, and why, without pointing at anything. Where one doubt holds for several owners, one visible line beside them may say it for all, if the reader can tell which names it covers.
+   - **Common words, figures, dates and every *not*.** Where the two hearings differ, take the kept one if the rest of the talk supports it. If nothing settles it, show both in *May be misheard*.
+   - **The spelling of a name.** Keep the board's and show the other beside it in *May be misheard*. Only the person, in what they typed or told you, or a source outside the recording settles it.
+4. **Claim only what you checked, and tell the person what changed.** Add to the `title` of *now*, after what stands there and in the meeting's language, what you compared and what you did not. Say it of the words and of who said them separately, and never call an owner checked who rests on the voice alone. In the conversation, name each change of substance: a decision lowered, an owner changed or filled in by the voice alone, a date corrected, a claim turned into a question.
+
+[after-the-meeting.md](../canvas/after-the-meeting.md) has the smaller points, and how to make a Canvas from a finished transcript.
+
+### Close the session
+
+When capture ends, wait within the session's remaining budget for kept runs. Check notes outside the Canvas that rest on live lines against them. Report incomplete finalization if it remains pending.
 
 A live dashboard is not the canonical wiki.
 

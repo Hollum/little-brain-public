@@ -60,7 +60,7 @@ Place it as soon as the question is clear, usually in the first minutes: the fra
 
 ## Rewrite now
 
-*Now* is the one part that is rewritten often. Replace its words inside `now-text`, from your mirror:
+Rewrite *now* only when the topic has changed, a decision has been made, or its words are no longer true. The page shows the reader what changed last, so a write at the top of the board takes them away from what you just added below. Never rewrite it only to report a finding or a detail. The clause for a stretch not heard yet (*A gap not heard yet*, below) is the one addition it takes besides. Replace its words inside `now-text`, from your mirror:
 
 ```json
 "description": "Says where the talk is",

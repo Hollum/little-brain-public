@@ -33,7 +33,7 @@ For a Canvas, briefing or investigation, notice gaps whose answers would change 
 - [Notes](references/canvas/notes.md) for the first board and photos. Check [what was said](references/canvas/what-was-said.md) before writing claims.
 - [Timing](references/canvas/when-to-write.md) for live updates and [edits](references/canvas/edits.md) for incremental changes.
 - [Diagrams](references/canvas/diagrams.md) for the main picture, [illustrations](references/canvas/illustrations.md) for a sketch, [parts](references/canvas/parts.md) for markup and [tokens](references/canvas/tokens.md) for extra styles.
-- [Final check](references/canvas/after-the-meeting.md) when capture ends or the transcript is complete. Consult [refusals](references/canvas/refusals.md) on a failed Canvas call.
+- When capture ends, [finish the Canvas](references/recording/live-session.md). [After the meeting](references/canvas/after-the-meeting.md) has the smaller points and a Canvas from a finished transcript. Only when the person asks, [check a finished board](references/discovery/investigate.md) against the project's files or the wiki. Consult [refusals](references/canvas/refusals.md) on a failed Canvas call.
 
 ## Memory
 
@@ -48,6 +48,6 @@ For a Canvas, briefing or investigation, notice gaps whose answers would change 
 
 ## This skill's version
 
-Skill version: 1
+Skill version: 2
 
 Do not call `get_status` for this check. When a `get_status` answer that you already have gives `skills` with a number for `little-brain` that is higher than the number above, this copy of the skill is old. Tell the person one time in the session, and ask whether to run `npx skills update` in the project's folder. Run it only after a yes. Then continue with the person's request. If the answer has no `skills`, do nothing.

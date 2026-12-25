@@ -14,11 +14,16 @@ curl -fsSL https://github.com/Hollum/little-brain-public/releases/latest/downloa
 ```
 
 It installs for your user only, with no administrator rights, and checks the download against the
-release's `SHA256SUMS`. Then:
+release's `SHA256SUMS`. Then install the transcription model. It says the size and asks first:
 
 ```sh
-memory-server setup      # installs the transcription model (it says the size and asks first)
-memory-server connect    # prints the line that connects Claude Code, Codex or another MCP client
+memory-server setup
+```
+
+Then print the line that connects Claude Code, Codex or another MCP client:
+
+```sh
+memory-server connect
 ```
 
 From version 0.4.0 the program updates itself. While it runs, it looks once a day for a new
@@ -43,8 +48,8 @@ npx skills add Hollum/little-brain-public
 ```
 
 The skill calls the server's tools, so the agent must also be connected to the server
-(`memory-server connect`). A client that loads skills from the MCP server, as Claude Code
-does, already gets it from there. Try `/little-brain start` to record or ask what was decided in a meeting. The command name can include the server name.
+(`memory-server connect`). Claude Code can also load the skill from the server, if you allow it when
+it asks. A copy installed with the command above doesn't depend on that. Try `/little-brain start` to record or ask what was decided in a meeting. The command name can include the server name.
 
 Each release's archive carries `THIRD-PARTY-NOTICES.txt`, the licences of the software the program
 includes.

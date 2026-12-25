@@ -13,7 +13,7 @@ Both read the same way: headings and pictures first, sentences only if they stop
 5. **Follow the talk.** `read_transcript` with the `recordingId` and `wait`, about every 10 seconds while people talk. Let an exchange settle before you write; a decision or a correction goes at once. [when-to-write.md](when-to-write.md) has the cadence.
 6. **Place the picture when the question is clear**, by an edit into its slot ([diagrams.md](diagrams.md)), with one sketch of the headline's choice or risk where it adds a fact (a fork, the object with its deciding measure, a before and after: [illustrations.md](illustrations.md)), and grow everything by small edits after. A second `set_canvas` would redraw the whole page under the reader. Recipes are in [edits.md](edits.md).
 7. **Keep a mirror.** Hold the last content and its version and apply your own edits to it, so your next `oldText` is exact without a read. Read again after `CANVAS_CHANGED`, `EDIT_NOT_FOUND`, or a call whose answer never came; after a lost answer, look for your part's `id` first, since an append sent twice lands twice.
-8. **End.** When the Recording ends, check the board against the finished transcript ([after-the-meeting.md](after-the-meeting.md)). Then stop writing, and say what the canvas holds and that it stays with the transcript, unless the answers said `temporary`.
+8. **End.** When the Recording ends, finish the board as [live-session.md](../recording/live-session.md) says (*Finish the Canvas*): write what is still unwritten, then check it once against the kept run by the rules there. Then stop writing, and say what the canvas holds and that it stays with the transcript, unless the answers said `temporary`.
 
 On `CANVAS_CHANGED`: read the canvas, apply your change to what it holds now, keep what other writers added, and call again with the new version. Every other refusal is in [refusals.md](refusals.md).
 
@@ -33,7 +33,7 @@ Read each reference when its moment comes:
 | [edits.md](edits.md) | Before the first `edit_canvas`, and after `EDIT_NOT_FOUND` or `EDIT_NOT_UNIQUE` |
 | [when-to-write.md](when-to-write.md) | Before you follow a live Recording |
 | [tokens.md](tokens.md) | When you need a token that notes.md does not already use |
-| [after-the-meeting.md](after-the-meeting.md) | When the Recording ends, or for a finished transcript |
+| [after-the-meeting.md](after-the-meeting.md) | For the smaller points of the check at the end, or for a finished transcript |
 | [refusals.md](refusals.md) | When a canvas tool refuses a call |
 
 ## The board
@@ -44,7 +44,7 @@ A reader trusts a board that is never surer than the meeting. That is the test f
 
 **The headline says where the main question stands, at its real strength.** Where the room decided it: the decision with its condition (*Open on 1 April, only if the permit has come*). Where it only agreed to put it to someone who decides: that (*Suggest to the landlord: a lease from March*), never as an order. Where nothing was decided on the main question: say so plainly (*Nothing decided yet: who runs the harbour kitchen is still argued*), even if smaller things were decided and stand in *Decided*; *Nothing decided yet* speaks of the main question alone. A question (*Can we open by the harbour this spring?*) only while the meeting is still on it. *Second shop* only names the topic. Our own count or worry is never the headline (*The key insight* below).
 
-**Now** is one line under the headline: the topic the talk is on now, and how far it got (*Two of them lean towards a hired head baker. The permit decides the date.*). It is what a person who looks up for two seconds reads, so keep it on the current topic and true before every write. It never reads as more settled than the frame below it.
+**Now** is one line under the headline: the topic the talk is on now, and how far it got (*Two of them lean towards a hired head baker. The permit decides the date.*). It is what a person who looks up for two seconds reads, so keep it on the current topic and true. Leave it alone while it is both: a write here takes the reader away from what you just added below. It never reads as more settled than the frame below it.
 
 **The picture** is one drawing, on the first screen and taking a real share of it on a laptop, made from the meeting's own question, so that the key insight is something the reader sees, not reads. When the question is *when*, the dates to scale, with the gap the deadline cannot cross. When it is *how much*, the amounts on one scale against the limit. *Where*, *why*, *which* and *who* each have their forms in [diagrams.md](diagrams.md). Choose the form from this meeting: a board that looks like every other board teaches the reader nothing about this one. If the talk turns to a second, separate question, the second picture goes below the frame. The first picture stays.
 
@@ -99,7 +99,7 @@ People find things where they last saw them. This is the one statement of the ru
 - **The picture is placed once**, when the question is clear, and changes by small edits that keep its scale: a bar's length, a label, a mark that moves, an option's fate. It is never replaced whole or swapped for another. A second question gets a second picture below the frame.
 - **A part a reader saw does not vanish or jump unless a line of the meeting is behind it**, such as an answered question or a decided point that moves to *Decided*, keeping its `id` so the page shows the move, or a part removed because its proposer withdrew it or a slip was corrected.
 - **What may move**: the headline and *now*, rewritten as the meeting moves, and the frame, which moves down once when the picture is placed.
-- **After the meeting nothing moves** but a line whose status the check lowers, which goes to its weaker list or group with its `id`; every other fix is made in place ([after-the-meeting.md](after-the-meeting.md)).
+- **After the meeting nothing moves** but a line whose status the check lowers, or raises because a numbered line holds the yes, which goes to its new list or group with its `id`; every other fix is made in place ([after-the-meeting.md](after-the-meeting.md)).
 
 ### A look of its own
 
@@ -115,7 +115,7 @@ These rules govern the meeting record and its picture. Keep outside facts, inclu
 
 - **Decided** needs a proposal and someone accepting it. Silence, or a senior person's suggestion, is not agreement. A leaning stays a leaning, a hope stays a hope, and a suggestion to someone else stays a suggestion.
 - **A task** exists when someone takes it. *"I can check"* is an offer: it goes under *Still open*, as *Offered, not taken*.
-- **Unknown stays unknown**: *Owner not said*, *Date not said*. `Speaker 2` is not a name, and stays off the face.
+- **Unknown stays unknown**: *Owner not said*, *Date not said*. `Speaker 2` is not a name, and stays off the face. An owner known only by the voice is never stated as a fact: the reader sees, without pointing at anything, that it is uncertain and why (for example *Probably Mei, going by the voice*). The task stays taken; only its owner is uncertain.
 - **The qualifier stays beside its claim**, in the same line or label: *at least two bakers*, not *two bakers*.
 - **No number that nobody said.** A number from a photo says so. A total of figures that were all said may stand, as *Total of what was said*. A sum or a date starts only from figures and dates that were said, never from today's or the Recording's date, and a weekday becomes a date only where someone said the date.
 - **An arrow or a link only when someone said it**, pointing the way the sentence goes. A drawing explains the mechanism that was said, not a plausible one.
@@ -130,7 +130,7 @@ Each part keeps its markup so that the page and other clients can follow it: an 
 - **Every part has a stable `id`**: a line, the picture, a bar, a mark. The page finds what changed by `id` and draws a selection around it, tagged with your client's name and your `description`.
 - **Change the smallest element** that holds what changed.
 - **Append at an anchor.** Every list ends with an end comment, `</ul><!-- /tasks -->`, and you append by replacing that text with the new line followed by the same text. Keep `>` out of a comment's text.
-- **One thing said is one call**, with every replacement that fact needs (a figure, the bar that draws it, the words of *now*). Separate facts get separate calls.
+- **One thing said is one call**, with every replacement that fact needs (a figure, the bar that draws it, its caption, and *now* or the headline where they state it). Separate facts get separate calls.
 - **`description` is the tag the person reads**: a few words that start with a verb, in the meeting's language. *Adds Mei's task*, *Corrects the owner to Sam*.
 
 **Motion** is rare and answers the person:
