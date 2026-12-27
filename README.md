@@ -62,7 +62,7 @@ doesn't find the skill, install it with the command above. That needs [Node.js](
 ## Get the newest Little Brain skill
 
 The skill is the instructions your agent follows when it uses Little Brain. The newest is
-version 2, and it comes with server 0.4.2.
+version 4, and it comes with server 0.4.3.
 
 The commands below go in Terminal, a program on your Mac: open it from Spotlight, paste one line at a
 time, and press Enter.
@@ -124,9 +124,9 @@ Do this in every project that has a copy. A copy stays old until you do. Your ag
 update it, but don't wait for that.
 
 **3. Start a new session with your agent,** and ask: "Which version of the Little Brain server is
-running, and which version of the skill are you using?" You should hear 0.4.2 or newer, and
-version 2. If the server is older, go back to step 1. If the skill is older, or your agent says it has
-no version number, go back to step 2. Hearing version 2 doesn't mean that every old copy is gone: the
+running, and which version of the skill are you using?" You should hear 0.4.3 or newer, and
+version 4. If the server is older, go back to step 1. If the skill is older, or your agent says it has
+no version number, go back to step 2. Hearing version 4 doesn't mean that every old copy is gone: the
 lists in step 2 show that.
 
 Claude Code may ask before it loads the skill from the server. Without your yes it isn't loaded, and
