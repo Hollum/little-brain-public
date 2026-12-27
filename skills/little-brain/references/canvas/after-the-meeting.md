@@ -4,7 +4,7 @@ Read this when the Recording you followed has ended, or when the person asks for
 
 ## What changed when the Recording ended
 
-While it recorded you read lines that were a few seconds old, some with no number and no Speaker. Afterwards the transcript is its kept runs: numbered lines, Speakers told apart, and a name where a Voice profile was recognised or the person named someone. Times may have shifted by a second or two, and `Speaker 2` may now be *Mei*. Some words are heard better and some worse, and a line can stand under the wrong voice.
+While it recorded you read lines that were a few seconds old, with no number and no Speaker. Afterwards the transcript is its kept runs: numbered lines, Speakers told apart, and a name where a Voice profile was recognised or the person named someone. Times may have shifted by a second or two, and `Speaker 2` may now be *Mei*. Some words are heard better and some worse, and a line can stand under the wrong voice.
 
 Wait until it is transcribed: `read_transcript`'s first line says how far (`transcribed to`), and `get_status` says what is under way. Then read it whole by `recordingId` (or `audioFile`), in parts where the first line says a next part begins.
 
@@ -16,7 +16,7 @@ It is one pass, after you have read the kept run to its end. For a part you woul
 - **Dates and figures.** Compare each with its kept line. A weekday stays a weekday unless someone said the date.
 - **Negations.** *"We will not ship Friday"* heard live as *"we will ship Friday"* is the costliest mishearing there is. Read each decision's line again, word by word.
 - **Conditions.** Every *only if*, *unless*, *for now* that the line holds is beside its claim, in the same line.
-- **Status.** Each `decided` has its acceptance in a line, each `committed` has someone taking the task in words, and each `done` has a line saying it was done. Lower any that has none, in the kept run or in a numbered line you read live ([what-was-said.md](what-was-said.md)), and any word that reads stronger than the kept line's own words: a suggestion shown as decided becomes *To suggest*, a hope shown as planned becomes *Hoped for, not arranged*, and the headline drops to its true strength with them (canvas.md, *The board*).
+- **Status.** Each `decided` has its acceptance in a line, each `committed` has someone taking the task in words, and each `done` has a line saying it was done. Lower any that has none, in the kept run or in a line you read live ([what-was-said.md](what-was-said.md)), and any word that reads stronger than the kept line's own words: a suggestion shown as decided becomes *To suggest*, a hope shown as planned becomes *Hoped for, not arranged*, and the headline drops to its true strength with them (canvas.md, *The board*).
 - **Doubtful words.** The line *May be misheard* holds what the two hearings leave doubtful, at most three, each with its alternative. Take an item out only when something other than the kept spelling settles it.
 - **Time.** A `title` that gives a time gives the kept line's time, as that read prints it.
 - **What is missing.** A decision or a taken task that the live board never caught is added now, at its list's anchor.

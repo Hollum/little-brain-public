@@ -48,6 +48,6 @@ For a Canvas, briefing or investigation, notice gaps whose answers would change 
 
 ## This skill's version
 
-Skill version: 2
+Skill version: 4
 
 Do not call `get_status` for this check. When a `get_status` answer that you already have gives `skills` with a number for `little-brain` that is higher than the number above, this copy of the skill is old. Tell the person one time in the session, and ask whether to run `npx skills update` in the project's folder. Run it only after a yes. Then continue with the person's request. If the answer has no `skills`, do nothing.

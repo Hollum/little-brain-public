@@ -170,7 +170,7 @@ An option's fate in a picture of options changes its word, its class, its `data-
 
 ## Answer a question
 
-A question is answered only when a kept line gives the answer. Then it is no longer open, and it moves to *Decided* in one call, keeping its `id`, so that the page shows a move and the reader sees where it went. Its status becomes `decided` and its word *Answered*. If *Nothing decided yet* still stands in *Decided*, the same call replaces it, as in *The first decision*.
+A question is answered only when a line gives the answer. Then it is no longer open, and it moves to *Decided* in one call, keeping its `id`, so that the page shows a move and the reader sees where it went. Its status becomes `decided` and its word *Answered*. If *Nothing decided yet* still stands in *Decided*, the same call replaces it, as in *The first decision*.
 
 ```json
 "description": "Answers who covers market days",
